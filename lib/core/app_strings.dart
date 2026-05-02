@@ -2,7 +2,7 @@ class AppStrings {
   static const String appName = 'Recipe App';
 
   // API Constants
-  static const String apiKey = '881e2be017c14543993e992be60f02e5';
+  static const String apiKey = 'your api key';
 
   // UI Strings
   static const String categories = 'Categories';
